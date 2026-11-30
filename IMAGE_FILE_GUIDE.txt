@@ -1,0 +1,28 @@
+IMAGE FILE GUIDE — FIRST Rucha_Portfolio_HTML_CSS CODE PACK
+
+The original HTML/CSS layout and page content are retained. Image references were added to the existing image/art placeholders.
+
+All image files are in the assets/ folder. The package already uses the names below, so no renaming is needed after extraction:
+
+- portrait(1).jpg (uploaded) -> assets/portrait.jpg
+  Used in: index.html hero portrait; about.html portrait
+- project-1.jpg -> assets/project-1.jpg
+  Used in: index.html first project; projects.html first project
+- project-2.jpg -> assets/project-2.jpg
+  Used in: index.html second project
+- project-3.jpg -> assets/project-3.jpg
+  Used in: index.html third project; projects.html campaign project
+- project-4.jpg -> assets/project-4.jpg
+  Used in: index.html fourth project; projects.html theatre identity
+- Packaging.png -> assets/Packaging.png
+  Used in: projects.html product packaging
+- sketch.jpg -> assets/sketch.jpg
+  Used in: projects.html typography exploration
+- project-10.jpg -> assets/project-10.jpg
+  Used in: about.html Explore image; projects.html board game image
+- ideas-in-bloom.webp -> assets/ideas-in-bloom.webp
+  Used in: about.html Dance image
+- ideas-in-bloom.jpg -> assets/ideas-in-bloom.jpg
+  Included as an alternate supplied format; not currently referenced.
+
+Keep the assets folder beside index.html, about.html, projects.html, skills.html, contact.html, and style.css.

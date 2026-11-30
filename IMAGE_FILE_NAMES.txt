@@ -1,0 +1,21 @@
+IMAGE FILE NAMES — SAVE YOUR PHOTOS IN THIS FOLDER
+
+Create a folder named: assets
+Place your own photos inside it using these exact filenames:
+
+1. portrait.jpg
+2. project-1.jpg
+3. project-2.jpg
+4. project-3.jpg
+5. project-4.jpg
+6. Packaging.png
+7. project-10.jpg
+8. sketch.jpg
+9. ideas-in-bloom.webp
+
+The HTML already contains the corresponding assets/... src paths.
+The ZIP intentionally does NOT include any image files.
+Do not rename the src paths unless you also update the matching HTML src.
+
+Photo tiles have no text overlays or decorative shape overlays.
+The Rucha portrait tile is left unchanged.
